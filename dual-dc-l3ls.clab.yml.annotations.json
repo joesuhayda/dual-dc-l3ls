@@ -1,0 +1,343 @@
+{
+  "freeTextAnnotations": [],
+  "freeShapeAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "dc1-sp1",
+      "position": {
+        "x": 440,
+        "y": 240
+      },
+      "icon": "spine",
+      "interfacePattern": "et{n}"
+    },
+    {
+      "id": "dc1-sp2",
+      "position": {
+        "x": 440,
+        "y": 480
+      },
+      "icon": "spine",
+      "interfacePattern": "et{n}"
+    },
+    {
+      "id": "dc1-lf1",
+      "position": {
+        "x": 240,
+        "y": 0
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0,
+      "interfacePattern": "et{n}"
+    },
+    {
+      "id": "dc1-bd1",
+      "position": {
+        "x": 640,
+        "y": 240
+      },
+      "icon": "pe",
+      "iconColor": "#bb7f16",
+      "iconCornerRadius": 0,
+      "interfacePattern": "et{n}"
+    },
+    {
+      "id": "dc1-bd2",
+      "position": {
+        "x": 640,
+        "y": 480
+      },
+      "icon": "pe",
+      "iconColor": "#bb7f16",
+      "iconCornerRadius": 0,
+      "interfacePattern": "et{n}"
+    },
+    {
+      "id": "dc1-lf2",
+      "position": {
+        "x": 240,
+        "y": 240
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0,
+      "interfacePattern": "et{n}"
+    },
+    {
+      "id": "dc1-lf3",
+      "position": {
+        "x": 240,
+        "y": 480
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0,
+      "interfacePattern": "et{n}"
+    },
+    {
+      "id": "dc1-lf4",
+      "position": {
+        "x": 240,
+        "y": 720
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0,
+      "interfacePattern": "et{n}"
+    },
+    {
+      "id": "dc1-ml1",
+      "position": {
+        "x": 40,
+        "y": 120
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0,
+      "interfacePattern": "et{n}"
+    },
+    {
+      "id": "dc1-ml2",
+      "position": {
+        "x": 40,
+        "y": 600
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0,
+      "interfacePattern": "et{n}"
+    },
+    {
+      "id": "dc1-ho1",
+      "position": {
+        "x": 40,
+        "y": 0
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc1-ho2",
+      "position": {
+        "x": 40,
+        "y": 240
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc1-ho3",
+      "position": {
+        "x": 40,
+        "y": 480
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc1-ho4",
+      "position": {
+        "x": 40,
+        "y": 720
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc1-ho5",
+      "position": {
+        "x": -160,
+        "y": 120
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc1-ho6",
+      "position": {
+        "x": -160,
+        "y": 600
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-ho6",
+      "position": {
+        "x": 1640,
+        "y": 600
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-ho5",
+      "position": {
+        "x": 1640,
+        "y": 120
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-ho4",
+      "position": {
+        "x": 1440,
+        "y": 720
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-ho3",
+      "position": {
+        "x": 1440,
+        "y": 480
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-ho2",
+      "position": {
+        "x": 1440,
+        "y": 240
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-ho1",
+      "position": {
+        "x": 1440,
+        "y": 0
+      },
+      "icon": "client",
+      "iconColor": "#1ce959",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-ml2",
+      "position": {
+        "x": 1440,
+        "y": 600
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-ml1",
+      "position": {
+        "x": 1440,
+        "y": 120
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-lf4",
+      "position": {
+        "x": 1240,
+        "y": 720
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-lf3",
+      "position": {
+        "x": 1240,
+        "y": 480
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-lf2",
+      "position": {
+        "x": 1240,
+        "y": 240
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-bd2",
+      "position": {
+        "x": 840,
+        "y": 480
+      },
+      "icon": "pe",
+      "iconColor": "#bb7f16",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-bd1",
+      "position": {
+        "x": 840,
+        "y": 240
+      },
+      "icon": "pe",
+      "iconColor": "#bb7f16",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-lf1",
+      "position": {
+        "x": 1240,
+        "y": 0
+      },
+      "icon": "leaf",
+      "iconColor": "#1cd1e9",
+      "iconCornerRadius": 0
+    },
+    {
+      "id": "dc2-sp2",
+      "position": {
+        "x": 1040,
+        "y": 480
+      },
+      "icon": "spine"
+    },
+    {
+      "id": "dc2-sp1",
+      "position": {
+        "x": 1040,
+        "y": 240
+      },
+      "icon": "spine"
+    }
+  ],
+  "edgeAnnotations": [
+    {
+      "id": "Clab-Link8",
+      "source": "dc1-sp1",
+      "target": "dc1-bd1",
+      "sourceEndpoint": "et5",
+      "targetEndpoint": "et1",
+      "endpointLabelOffsetEnabled": true,
+      "endpointLabelOffset": 20
+    }
+  ],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {}
+}

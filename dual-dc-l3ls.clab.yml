@@ -1,0 +1,171 @@
+name: dual-dc-l3ls
+
+mgmt:
+  network: custom-mgmt
+  ipv4-subnet: 198.18.0.0/22
+  ipv4-gw: 198.18.3.254
+
+topology:
+  kinds:
+    arista_ceos:
+      image: ceos:4.35.01F
+    linux:
+      image: alpine:latest
+
+  nodes:
+    ### DC1
+    dc1-sp1:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.1.11
+    dc1-sp2:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.1.12
+    dc1-lf1:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.1.21
+    dc1-bd1:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.1.22
+    dc1-bd2:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.1.31
+    dc1-lf2:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.1.32
+    dc1-lf3:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.1.33
+    dc1-lf4:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.1.34
+    dc1-ml1:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.1.41
+    dc1-ml2:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.1.42
+    dc1-ho1:
+      kind: linux
+      mgmt-ipv4: 198.18.1.51
+    dc1-ho2:
+      kind: linux
+      mgmt-ipv4: 198.18.1.52
+    dc1-ho3:
+      kind: linux
+      mgmt-ipv4: 198.18.1.53
+    dc1-ho4:
+      kind: linux
+      mgmt-ipv4: 198.18.1.54
+    dc1-ho5:
+      kind: linux
+      mgmt-ipv4: 198.18.1.55
+    dc1-ho6:
+      kind: linux
+      mgmt-ipv4: 198.18.1.56
+    ###DC2
+    dc2-sp1:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.2.11
+    dc2-sp2:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.2.12
+    dc2-lf1:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.2.21
+    dc2-bd1:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.2.22
+    dc2-bd2:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.2.31
+    dc2-lf2:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.2.32
+    dc2-lf3:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.2.33
+    dc2-lf4:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.2.34
+    dc2-ml1:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.2.41
+    dc2-ml2:
+      kind: arista_ceos
+      mgmt-ipv4: 198.18.2.42
+    dc2-ho1:
+      kind: linux
+      mgmt-ipv4: 198.18.2.51
+    dc2-ho2:
+      kind: linux
+      mgmt-ipv4: 198.18.2.52
+    dc2-ho3:
+      kind: linux
+      mgmt-ipv4: 198.18.2.53
+    dc2-ho4:
+      kind: linux
+      mgmt-ipv4: 198.18.2.54
+    dc2-ho5:
+      kind: linux
+      mgmt-ipv4: 198.18.2.55
+    dc2-ho6:
+      kind: linux
+      mgmt-ipv4: 198.18.2.56
+
+  links:
+    ### DC1
+    - endpoints: [ "dc1-sp1:et1", "dc1-lf1:et1" ]
+    - endpoints: [ "dc1-sp1:et2", "dc1-lf2:et1" ]
+    - endpoints: [ "dc1-sp1:et3", "dc1-lf3:et1" ]
+    - endpoints: [ "dc1-sp1:et4", "dc1-lf4:et1" ]
+    - endpoints: [ "dc1-sp2:et1", "dc1-lf1:et2" ]
+    - endpoints: [ "dc1-sp2:et2", "dc1-lf2:et2" ]
+    - endpoints: [ "dc1-sp2:et3", "dc1-lf3:et2" ]
+    - endpoints: [ "dc1-sp2:et4", "dc1-lf4:et2" ]
+    - endpoints: [ "dc1-sp1:et5", "dc1-bd1:et1" ]
+    - endpoints: [ "dc1-sp1:et6", "dc1-bd2:et1" ]
+    - endpoints: [ "dc1-sp2:et5", "dc1-bd1:et2" ]
+    - endpoints: [ "dc1-sp2:et6", "dc1-bd2:et2" ]
+    - endpoints: [ "dc1-lf1:et11", "dc1-lf2:et11" ]
+    - endpoints: [ "dc1-lf1:et12", "dc1-lf2:et12" ]
+    - endpoints: [ "dc1-lf3:et11", "dc1-lf4:et11" ]
+    - endpoints: [ "dc1-lf3:et12", "dc1-lf4:et12" ]
+    - endpoints: [ "dc1-bd1:et11", "dc1-bd2:et11" ]
+    - endpoints: [ "dc1-bd1:et12", "dc1-bd2:et12" ]
+    - endpoints: [ "dc1-lf1:et3", "dc1-ml1:et1" ]
+    - endpoints: [ "dc1-lf2:et3", "dc1-ml1:et2" ]
+    - endpoints: [ "dc1-lf3:et3", "dc1-ml2:et1" ]
+    - endpoints: [ "dc1-lf4:et3", "dc1-ml2:et2" ]
+    - endpoints: [ "dc1-lf1:et21", "dc1-ho1:eth1" ]
+    - endpoints: [ "dc1-lf2:et21", "dc1-ho2:eth1" ]
+    - endpoints: [ "dc1-lf3:et21", "dc1-ho3:eth1" ]
+    - endpoints: [ "dc1-lf4:et4", "dc1-ho4:eth1" ]
+    - endpoints: [ "dc1-ml1:et21", "dc1-ho5:eth1" ]
+    - endpoints: [ "dc1-ml2:et21", "dc1-ho6:eth1" ]
+    ### DC2
+    - endpoints: [ "dc2-sp1:et1", "dc2-lf1:et1" ]
+    - endpoints: [ "dc2-sp1:et2", "dc2-lf2:et1" ]
+    - endpoints: [ "dc2-sp1:et3", "dc2-lf3:et1" ]
+    - endpoints: [ "dc2-sp1:et4", "dc2-lf4:et1" ]
+    - endpoints: [ "dc2-sp2:et1", "dc2-lf1:et2" ]
+    - endpoints: [ "dc2-sp2:et2", "dc2-lf2:et2" ]
+    - endpoints: [ "dc2-sp2:et3", "dc2-lf3:et2" ]
+    - endpoints: [ "dc2-sp2:et4", "dc2-lf4:et2" ]
+    - endpoints: [ "dc2-sp1:et5", "dc2-bd1:et1" ]
+    - endpoints: [ "dc2-sp1:et6", "dc2-bd2:et1" ]
+    - endpoints: [ "dc2-sp2:et5", "dc2-bd1:et2" ]
+    - endpoints: [ "dc2-sp2:et6", "dc2-bd2:et2" ]
+    - endpoints: [ "dc2-lf1:et3", "dc2-ml1:et1" ]
+    - endpoints: [ "dc2-lf2:et3", "dc2-ml1:et2" ]
+    - endpoints: [ "dc2-lf3:et3", "dc2-ml2:et1" ]
+    - endpoints: [ "dc2-lf4:et3", "dc2-ml2:et2" ]
+    - endpoints: [ "dc2-lf1:et21", "dc2-ho1:eth1" ]
+    - endpoints: [ "dc2-lf2:et21", "dc2-ho2:eth1" ]
+    - endpoints: [ "dc2-lf3:et21", "dc2-ho3:eth1" ]
+    - endpoints: [ "dc2-lf4:et4", "dc2-ho4:eth1" ]
+    - endpoints: [ "dc2-ml1:et21", "dc2-ho5:eth1" ]
+    - endpoints: [ "dc2-ml2:et21", "dc2-ho6:eth1" ]
+    - endpoints: [ "dc1-bd1:et31", "dc2-bd1:eth31" ]
+    - endpoints: [ "dc1-bd1:et32", "dc2-bd2:eth31" ]
+    - endpoints: [ "dc1-bd2:et31", "dc2-bd1:eth32" ]
+    - endpoints: [ "dc1-bd2:et32", "dc2-bd2:eth32" ]
